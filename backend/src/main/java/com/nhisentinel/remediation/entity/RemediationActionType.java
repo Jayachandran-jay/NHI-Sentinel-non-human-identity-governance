@@ -1,0 +1,12 @@
+package com.nhisentinel.remediation.entity;
+
+public enum RemediationActionType {
+    ASSIGN_OWNER,
+    PROPOSE_LEAST_PRIVILEGE,
+    REQUEST_CREDENTIAL_ROTATION,
+    DEACTIVATE_UNUSED_ACCESS_KEY,
+    REVIEW_BROAD_TRUST,
+    REQUEST_RETIREMENT,
+    DECOMMISSION_IDENTITY
+}
+

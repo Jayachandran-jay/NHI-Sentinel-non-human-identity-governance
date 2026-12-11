@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/nhi_sentinel_test
+    username: nhi_user
+    password: nhi_dev_password
+  flyway:
+    clean-disabled: false
+
+nhi:
+  security:
+    jwt:
+      secret: test-only-jwt-secret-key-at-least-64-characters-long-for-hmac-sha256-signing
+      expiration-ms: 3600000
+    rate-limit:
+      auth-requests-per-minute: 1000
+
